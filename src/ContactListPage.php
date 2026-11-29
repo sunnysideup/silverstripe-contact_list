@@ -12,7 +12,7 @@ use Sunnysideup\ContactList\Model\Contact;
 
 class ContactListPage extends Page
 {
-    private static $icon = 'contact_list/images/treeicons/ContactListPage';
+    private static $icon = 'sunnysideup/contact_list: client/images/treeicons/ContactListPage-file.gif';
 
     /**
      * @var string Description of the class functionality, typically shown to a user

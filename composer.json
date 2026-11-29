@@ -19,10 +19,11 @@
     }
   ],
   "require": {
-    "sunnysideup/table_filter_sort": "5.x-dev",
-    "sunnysideup/title_dataobject": "5.x-dev",
-    "sunnysideup/email_address_database_field": "5.x-dev",
-    "silverstripe/framework": "^4.0 || ^5.0"
+    "sunnysideup/table_filter_sort": "dev-main",
+    "sunnysideup/title_dataobject": "dev-main",
+    "sunnysideup/email_address_database_field": "dev-main",
+    "silverstripe/framework": "^6.0",
+    "silverstripe/cms": "^6.0"
   },
   "extra": {
     "expose": [
