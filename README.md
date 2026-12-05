@@ -8,14 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/contact_list/d/monthly)](https://packagist.org/packages/sunnysideup/contact_list)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/contact_list/classes.xhtml)
-
+![helpfulrobot](https://helpfulrobot.io/sunnysideup/contact_list/badge)
 
 ## Requirements
 
